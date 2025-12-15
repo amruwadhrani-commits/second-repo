@@ -1,0 +1,53 @@
+h1{
+    margin-right: 200px;
+    margin-left: 250px;
+}
+#para1{
+    text-align:center;
+    background-color:lightgreen;
+    margin-right:230px;
+    margin-left: 250px;
+    word-spacing:385px ;
+}
+.container{
+    
+    margin-left: 250px;
+}
+.container p{
+    word-spacing: normal;
+    padding-left: 260px;
+    position: absolute;
+    top: 95px;
+    
+    
+}
+h2{
+    background-color: white;
+    margin-left:250px ;
+    margin-right: 250px;
+}
+ol{
+    margin-left: 250px;
+    margin-right: 250px;
+}
+h3{
+    background-color: white;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+ul{
+    margin-left: 250px;
+    margin-right: 250px;
+}
+.head2{
+    margin-right: 645px;
+}
+a{
+    margin-right: 250px;
+    margin-left: 250px;
+}
+
+
+
+
+
